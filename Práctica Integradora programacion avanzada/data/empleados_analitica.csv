@@ -1,0 +1,48 @@
+id_empleado,nombre,edad,genero,ciudad,departamento,nivel_educativo,fecha_ingreso,antiguedad_anios,experiencia_anios,salario_mensual,satisfaccion_laboral,desempeno,rotacion
+EMP-001,Ana Sofía Martínez,29,Femenino,CDMX,Tecnología,Licenciatura,2021-03-15,5,6,42500,4,4.5,No
+EMP-002,Carlos Eduardo López,35,Masculino,Monterrey,Ventas,Licenciatura,2019-07-01,7,11,38000,3,3.8,No
+EMP-003,Mariana Gómez Ruiz,24,Femenino,Guadalajara,Marketing,Licenciatura,2024-01-10,2,2,21500,4,4.1,No
+EMP-004,Jorge Luis Hernández,48,Masculino,CDMX,Finanzas,Maestría,2015-11-20,11,22,68000,5,4.9,No
+EMP-005,Lucía Fernanda Torres,31,Femenino,cdmx,TI,Ingeniería,2020-05-12,6,8,46000,2,3.5,Si
+EMP-006,Roberto Sánchez Díaz,41,Masculino,Monterrey,Operaciones,Licenciatura,2018-02-14,8,16,34000,3,3.2,No
+EMP-007,Valeria Castro Vega,27,Femenino,Puebla,Recursos Humanos,Licenciatura,2022-08-01,4,4,24000,4,4.0,No
+EMP-008,Alejandro Morales Cruz,52,Masculino,CDMX,Finanzas,Doctorado,2012-04-03,14,26,89000,5,4.8,No
+EMP-009,Paola Andrea Jiménez,33,F,Guadalajara,Tecnología,Maestría,2019-09-18,7,9,54000,4,4.6,No
+EMP-010,Diego Armando Reyes,26,M,Querétaro,Ventas,Preparatoria,2023-06-15,3,3,18500,2,2.9,Si
+EMP-011,Fernanda Ríos Salazar,38,Femenino,Monterrey,Marketing,Maestría,2017-10-05,9,14,49500,4,4.3,No
+EMP-012,Luis Fernando Mendoza,30,Masculino,Ciudad de México,Tecnología,Ingeniería,2021-01-20,5,7,44000,3,3.9,No
+EMP-013,Sofía Alejandra Ortiz,22,Femenino,Puebla,Ventas,Licenciatura,2025-02-01,1,1,16500,3,3.4,Si
+EMP-014,Héctor Manuel Vargas,45,Masculino,CDMX,Operaciones,Licenciatura,2016-06-30,10,20,39000,2,3.1,Si
+EMP-015,Gabriela Núñez Paredes,36,Femenino,Querétaro,Recursos Humanos,Maestría,2018-11-12,8,12,41000,5,4.7,No
+EMP-005,Lucía Fernanda Torres,31,Femenino,cdmx,TI,Ingeniería,2020-05-12,6,8,46000,2,3.5,Si
+EMP-016,Ricardo Flores Silva,28,Masculino,Guadalajara,TI,Ingeniería,2022-03-10,4,5,39500,,4.2,No
+EMP-017,Daniela Navarro Soto,34,Femenino,CDMX,Finanzas,Licenciatura,2019-04-22,7,10,,4,4.4,No
+EMP-018,Andrés Felipe Romero,59,Masculino,Monterrey,Operaciones,Preparatoria,2010-08-19,16,32,29500,3,3.6,No
+EMP-019,Camila Estefanía Peña,25,Femenino,Querétaro,Marketing,Licenciatura,2023-09-01,3,3,22000,5,4.5,No
+EMP-020,Eduardo Javier Molina,42,Masculino,CDMX,Tecnología,Maestría,2016-01-15,10,18,285000,4,4.9,No
+EMP-021,Natalia Beatriz Luna,32,Femenino,guadalajara,ventas,Licenciatura,15/05/2020,6,9,31000,1,2.5,Si
+EMP-022,Óscar Iván Chávez,29,Masculino,Monterrey,Tecnología,Ingeniería,2021-07-19,5,6,43500,4,4.1,No
+EMP-023,Mónica Patricia Aguilar,47,Femenino,CDMX,Recursos Humanos,Maestría,2014-03-28,12,21,58000,4,4.6,No
+EMP-024,Sergio Alejandro Medina,37,Masculino,Puebla,Operaciones,Licenciatura,2018-09-10,8,13,32500,3,3.7,No
+EMP-025,Ximena Guadalupe Solís,23,Femenino,CDMX,Marketing,Licenciatura,2024-08-12,2,1,19000,2,3.0,Si
+EMP-026,Raúl Enrique Delgado,145,Masculino,Monterrey,Finanzas,Licenciatura,2017-05-04,9,15,47000,3,3.8,No
+EMP-027,Andrea Carolina Ibarra,31,Femenino,Querétaro,Tecnología,Ingeniería,2020-10-11,6,8,45000,5,4.8,No
+EMP-028,Arturo Benjamín Cortés,40,Masculino,CDMX,Ventas,Licenciatura,2017-02-20,9,17,$41500,3,3.9,No
+EMP-029,Patricia Elena Campos,35,Femenino,Guadalajara,Finanzas,Maestría,2019-12-01,7,11,51000,4,4.3,No
+EMP-030,Francisco Javier León,28,Masculino,puebla,TI,Ingeniería,2022-01-17,4,-3,37000,4,4.0,No
+EMP-012,Luis Fernando Mendoza,30,Masculino,Ciudad de México,Tecnología,Ingeniería,2021-01-20,5,7,44000,3,3.9,No
+EMP-031,Verónica Isabel Herrera,44,Femenino,Monterrey,Recursos Humanos,Licenciatura,2015-08-24,11,19,43000,4,4.2,No
+EMP-032,Guillermo Antonio Ponce,55,Masculino,CDMX,Operaciones,Preparatoria,2011-11-02,15,28,31000,2,3.3,Si
+EMP-033,Renata Valentina Pacheco,27,Femenino,Querétaro,Ventas,Licenciatura,2022-06-14,4,4,25500,3,3.6,No
+EMP-034,Marco Antonio Guerrero,39,Masculino,CDMX,Tecnología,Doctorado,2017-09-09,9,15,76000,5,4.9,No
+EMP-035,Lorena Fabiola Cabrera,33,Femenino,Monterrey,Marketing,Licenciatura,2020-02-28,6,9,33500,,3.8,No
+EMP-036,Ernesto Alonso Miranda,46,Masculino,Guadalajara,Operaciones,Ingeniería,2015-04-16,11,22,450000,1,2.2,Si
+EMP-037,Claudia Marisol Domínguez,29,Femenino,Puebla,Finanzas,Licenciatura,2021-10-04,5,6,35000,4,4.1,No
+EMP-038,,36,Masculino,CDMX,Ventas,Maestría,2018-07-23,8,12,48000,3,4.0,No
+EMP-039,Adriana Lizeth Cervantes,26,Femenino,Monterrey,Tecnología,Ingeniería,2023-03-13,3,3,36500,5,4.5,No
+EMP-040,José Manuel Espinosa,50,Masculino,Querétaro,Operaciones,Licenciatura,2013-05-19,13,24,38500,3,3.5,No
+EMP-041,Paulina Montserrat Lara,31,Femenino,CDMX,Marketing,Maestría,2020-11-30,6,8,44500,4,4.4,No
+EMP-042,Gustavo Adolfo Mejía,43,Masculino,Guadalajara,Recursos Humanos,Licenciatura,2016-12-05,10,18,40500,2,3.1,Si
+EMP-043,Elena Beatriz Valdez,28,Femenino,CDMX,Finanzas,Licenciatura,2022-04-18,4,5,36000,4,4.2,No
+EMP-044,Rodrigo Sebastián Tapia,34,Masculino,Monterrey,Ventas,Licenciatura,2019-08-26,7,10,37500,1,2.7,Si
+EMP-045,Karla Vanessa Ochoa,30,Femenino,Puebla,Tecnología,Ingeniería,2021-06-07,5,7,42000,5,4.7,No
